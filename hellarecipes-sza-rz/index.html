@@ -15,7 +15,7 @@
         <nav>
             <ul class="list-unstyled d-flex flex-wrap align-items-center justify-content-between m-0">
                 <li>
-                    <a href="index.html"><img src="img" alt="FOOD logó" class="logo"></a>
+                    <a href="index.html"><img src="img/logo.svg" alt="FOOD logó" class="logo"></a>
                 </li>
                 <li class="nav-links">
                     <a href="index.html" class="nav-btn active">Főoldal</a>
@@ -35,21 +35,10 @@
             <div class="bg"></div>
             <div class="container text-center">
                 <p class="kicker">FOOD &bull; receptkönyv</p>
-                <h1 class="hero-title">
-                    <span class="line">Főzz valami</span>
-                    <span class="line"><em>újat</em> ma.</span>
-                </h1>
-                <p class="hero-sub">Receptek a világ minden tájáról, egy helyen. Válassz kategóriát, keress hozzávalóra, vagy bízd a véletlenre.</p>
-                <div class="d-flex flex-wrap gap-3 justify-content-center">
-                    <a href="recipes.html" class="gomb gomb-sarga">Receptek böngészése <i class="bi bi-arrow-right"></i></a>
-                    <button type="button" class="gomb gomb-uveg veletlen-gomb"><i class="bi bi-shuffle"></i> Meglepetés recept</button>
-                </div>
+                <h1 class="hero-title">Főzz valami újat ma</h1>
+                <p class="hero-sub">Receptek a világ minden tájáról, egy helyen.</p>
             </div>
-            <a class="hero-forras" href="recipes.html"></a>
         </section>
-        <div class="marquee" aria-hidden="true">
-            <div class="marquee-track"></div>
-        </div>
         <section class="bg-section napi">
             <div class="bg"></div>
             <div class="container text-center">
@@ -57,18 +46,17 @@
                 <h2 class="szekcio-cim napi-nev">Betöltés...</h2>
                 <div class="napi-meta"></div>
                 <div class="napi-kep">
-                    <img src="" alt="">
+                    <img src="img/napi-hatter.jpg" alt="">
                 </div>
-                <a href="recipes.html" class="gomb-szeles napi-gomb">Recept megnyitása <i class="bi bi-arrow-right"></i></a>
+                <a href="recipes.html" class="gomb gomb-sarga napi-gomb">Recept megnyitása <i class="bi bi-arrow-right"></i></a>
             </div>
         </section>
         <section class="bg-section kategoriak">
             <div class="bg"></div>
             <div class="container">
-                <p class="kicker text-center">Fedezd fel</p>
                 <h2 class="szekcio-cim text-center">Kategóriák</h2>
-                <div class="kategoria-racs"></div>
-                <div class="d-flex justify-content-end mt-4">
+                <div class="kategoria-tartalom">
+                    <div class="kategoria-racs"></div>
                     <a href="recipes.html" class="gomb gomb-uveg">Összes recept <i class="bi bi-arrow-right"></i></a>
                 </div>
             </div>
@@ -78,13 +66,14 @@
         <div class="container">
             <div class="row g-4">
                 <div class="col-md-4">
-                    <img src="img/foodlogo.jpg" alt="FOOD logó" class="footer-logo">
+                    <img src="img/logo.svg" alt="FOOD logó" class="footer-logo">
                     <p>Receptek, hozzávalók és ötletek minden napra.</p>
                 </div>
                 <div class="col-md-4">
                     <h3>Oldalak</h3>
                     <a href="index.html">Főoldal</a>
                     <a href="recipes.html">Receptek</a>
+                    <a href="rolunk.html">Rólunk</a>
                     <a href="feedback.html">Visszajelzés</a>
                 </div>
                 <div class="col-md-4">
