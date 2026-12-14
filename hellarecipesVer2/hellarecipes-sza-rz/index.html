@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOOD receptkönyv</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/media.css">
+</head>
+<body>
+    <header class="w-100 site-header">
+        <nav>
+            <ul class="list-unstyled d-flex flex-wrap align-items-center justify-content-between m-0">
+                <li>
+                    <a href="index.html"><img src="img/logo.svg" alt="FOOD logó" class="logo"></a>
+                </li>
+                <li class="nav-links">
+                    <a href="index.html" class="nav-btn active">Főoldal</a>
+                    <a href="feedback.html" class="nav-btn">Visszajelzés</a>
+                </li>
+                <li>
+                    <div class="profile-icon d-flex align-items-center justify-content-center">
+                        <i class="bi bi-person"></i>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="hiba alert alert-danger d-none m-3"></div>
+        <section class="bg-section hero">
+            <div class="bg"></div>
+            <div class="container text-center">
+                <p class="kicker">FOOD &bull; receptkönyv</p>
+                <h1 class="hero-title">Főzz valami újat ma</h1>
+                <p class="hero-sub">Receptek a világ minden tájáról, egy helyen.</p>
+            </div>
+        </section>
+        <section class="bg-section napi">
+            <div class="bg"></div>
+            <div class="container text-center">
+                <p class="kicker">A nap receptje</p>
+                <h2 class="szekcio-cim napi-nev">Betöltés...</h2>
+                <div class="napi-meta"></div>
+                <div class="napi-kep">
+                    <img src="img/napi-hatter.jpg" alt="">
+                </div>
+                <a href="recipes.html" class="gomb gomb-sarga napi-gomb">Recept megnyitása <i class="bi bi-arrow-right"></i></a>
+            </div>
+        </section>
+        <section class="bg-section kategoriak">
+            <div class="bg"></div>
+            <div class="container">
+                <h2 class="szekcio-cim text-center">Kategóriák</h2>
+                <div class="kategoria-tartalom">
+                    <div class="kategoria-racs"></div>
+                    <a href="recipes.html" class="gomb gomb-uveg">Összes recept <i class="bi bi-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <img src="img/logo.svg" alt="FOOD logó" class="footer-logo">
+                    <p>Receptek, hozzávalók és ötletek minden napra.</p>
+                </div>
+                <div class="col-md-4">
+                    <h3>Oldalak</h3>
+                    <a href="index.html">Főoldal</a>
+                    <a href="recipes.html">Receptek</a>
+                    <a href="rolunk.html">Rólunk</a>
+                    <a href="feedback.html">Visszajelzés</a>
+                </div>
+                <div class="col-md-4">
+                    <h3>Adatok</h3>
+                    <p>A recepteket és képeket a <a href="https://www.themealdb.com" target="_blank">TheMealDB</a> szolgáltatja.</p>
+                </div>
+            </div>
+            <p class="text-center copy"><span class="ev"></span> &copy; FOOD receptkönyv &bull; Minden jog fenntartva!</p>
+        </div>
+    </footer>
+    <script src="js/Recept.js"></script>
+    <script src="js/apiKezeles.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>

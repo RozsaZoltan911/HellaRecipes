@@ -1,0 +1,168 @@
+@media (max-width: 991px){
+    .kereso-hely{
+        order: 3;
+        flex: 1 1 100%;
+    }
+
+    .kereso{
+        max-width: none;
+    }
+
+    .lista-oldal{
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .szurok{
+        width: 220px;
+        padding: 16px;
+        border-radius: 16px;
+        align-self: flex-start;
+    }
+
+    .lista-tartalom{
+        padding: 0;
+    }
+
+    .lista-racs{
+        grid-template-columns: repeat(2, 1fr);
+    }    .nav-links{
+        order: 3;
+        width: 100%;
+    }
+
+    .nav-links .nav-btn{
+        flex: 1;
+    }
+
+    .hero{
+        padding: 100px 0;
+    }
+
+    .hero .hero-title{
+        font-size: 4rem;
+    }
+
+    .napi, .kategoriak{
+        padding: 60px 0;
+    }
+
+    .kategoria-racs{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .bemutatkozas{
+        padding: 40px 0;
+    }
+
+    .szakertok{
+        padding: 40px 0;
+    }
+
+    .szakertok-cim{
+        top: 0;
+        margin-bottom: 24px;
+        padding: 14px 50px;
+    }
+
+    .rolunk-kep{
+        height: 360px;
+    }
+
+    .osszes-recept{
+        padding: 40px 0;
+    }
+}
+
+@media (max-width: 767px){
+    .lista-oldal{
+        flex-direction: column;
+        padding: 12px;
+    }
+
+    .szurok{
+        width: 100%;
+    }
+
+    .lista-tartalom{
+        width: 100%;
+    }
+
+    .lista-racs{
+        grid-template-columns: 1fr;
+    }    header{
+        padding: 6px 8px;
+    }
+
+    nav img.logo{
+        width: 110px;
+        height: 56px;
+    }
+
+    .nav-btn{
+        padding: 4px 10px;
+        font-size: 16px;
+        letter-spacing: .05em;
+    }
+
+    .hero{
+        padding: 70px 0;
+    }
+
+    .hero .hero-title{
+        font-size: 2.8rem;
+    }
+
+    .kicker{
+        font-size: 16px;
+        letter-spacing: .2em;
+    }
+
+    .szekcio-cim{
+        font-size: 2.2rem;
+    }
+
+    .napi-kep{
+        height: 260px;
+    }
+
+    .kategoria-tartalom{
+        flex-direction: column;
+        align-items: stretch;
+        gap: 24px;
+    }
+
+    .kategoria-tartalom .gomb{
+        text-align: center;
+    }
+
+    .kategoria-kartya img{
+        height: 80px;
+    }
+
+    .bemutatkozas-doboz{
+        flex-direction: column;
+    }
+
+    .bemutatkozas-doboz img{
+        width: 100%;
+        height: 200px;
+    }
+
+    .bemutatkozas-szoveg{
+        padding: 24px;
+        text-align: center;
+    }
+
+    .bemutatkozas-szoveg h1{
+        font-size: 2.4rem;
+    }
+
+    .szakertok-cim{
+        font-size: 2rem;
+    }
+
+    .rolunk-kep{
+        height: 250px;
+    }
+}

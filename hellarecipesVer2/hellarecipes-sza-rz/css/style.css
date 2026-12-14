@@ -1,0 +1,329 @@
+
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css");
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..900;1,9..144,500..900&family=Smooch+Sans:wght@300..800&display=swap');
+
+body{
+    font-family: "Smooch Sans", sans-serif;
+    font-size: 22px;
+    line-height: 1.45;
+    font-weight: 400;
+    background-color: #f5ede0;
+    color: #1a1410;
+}
+
+img{
+    max-width: 100%;
+    object-fit: cover;
+}
+
+h1, h2, h3, .serif{
+    font-family: "Fraunces", serif;
+}
+
+::selection{
+    background: #f2b43c;
+    color: #1a1410;
+}
+
+header{
+    padding: 10px 24px;
+}
+
+.site-header{
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: #f5ede0;
+    border-bottom: 2px solid #1a1410;
+}
+
+.site-header ul > li{
+    margin: 6px 10px;
+}
+
+nav img.logo{
+    width: 150px;
+    height: 80px;
+    object-fit: contain;
+    object-position: center center;
+    background: #fff;
+    border: 2px solid #1a1410;
+    border-radius: 16px;
+    padding: 4px 10px;
+}
+
+.nav-links{
+    display: flex;
+}
+
+.nav-links a + a{
+    margin-left: 12px;
+}
+
+.nav-btn{
+    border: 2px solid #1a1410;
+    border-radius: 50px;
+    padding: 6px 26px;
+    color: #1a1410;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: .12em;
+    font-weight: 700;
+    font-size: 18px;
+    text-align: center;
+}
+
+.nav-btn:hover, .nav-btn.active{
+    background-color: #1a1410;
+    color: #f5ede0;
+}
+
+.profile-icon{
+    border-radius: 50px;
+    height: 50px;
+    width: 50px;
+    background-color: rgb(151, 60, 0);
+    color: #fff;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.profile-icon:hover{
+    background-color: #c8471d;
+}
+
+.bg-section{
+    position: relative;
+    overflow: hidden;
+    color: #fff;
+    background-color: #1a1410;
+}
+
+.bg-section .bg{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    z-index: 0;
+}
+
+.bg-section::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    background-color: rgba(26, 20, 16, .7);
+}
+
+.bg-section > .container{
+    position: relative;
+    z-index: 2;
+}
+
+.oldal-hatter .bg{
+    position: fixed;
+}
+
+.oldal-hatter::after{
+    position: fixed;
+    background-color: rgba(26, 20, 16, .78);
+}
+
+.oldal-hatter{
+    overflow: visible;
+    min-height: 100vh;
+}
+
+.kicker{
+    font-size: 18px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .35em;
+    color: #f2b43c;
+    margin-bottom: 14px;
+}
+
+.hero-title{
+    font-size: 9rem;
+    line-height: .95;
+    font-weight: 800;
+    letter-spacing: -.03em;
+    margin-bottom: 28px;
+}
+
+.hero-title.kisebb{
+    font-size: 5.5rem;
+}
+
+.hero-title em{
+    font-style: italic;
+    color: #f2b43c;
+}
+
+.line{
+    display: block;
+    overflow: hidden;
+    padding-bottom: .08em;
+}
+
+.hero-sub{
+    max-width: 620px;
+    margin: 0 auto 34px;
+    font-size: 24px;
+    color: #f1e8da;
+}
+
+.gomb{
+    display: inline-block;
+    border-radius: 50px;
+    padding: 12px 30px;
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: .05em;
+    text-decoration: none;
+    border: 2px solid transparent;
+    cursor: pointer;
+}
+
+.gomb:hover{
+    text-decoration: underline;
+}
+
+.gomb i{
+    margin: 0 6px;
+}
+
+.gomb-sarga{
+    background-color: #f2b43c;
+    color: #1a1410;
+}
+
+.gomb-sarga:hover{
+    background-color: #fff;
+    color: #1a1410;
+}
+
+.gomb-uveg{
+    background-color: rgba(255, 255, 255, .15);
+    border-color: rgba(255, 255, 255, .6);
+    color: #fff;
+}
+
+.gomb-uveg:hover{
+    background-color: #fff;
+    color: #1a1410;
+}
+
+.recept-kartya{
+    background-color: #1a1410;
+    border: 2px solid #f2b43c;
+    border-radius: 22px;
+    padding: 30px;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, .45);
+}
+
+.recept-nev{
+    color: #f2b43c;
+    font-size: 3.2rem;
+    font-weight: 800;
+    line-height: 1.05;
+}
+
+.recept-meta{
+    margin: 14px 0 12px;
+}
+
+.napi-meta span, .recept-meta span{
+    display: inline-block;
+    margin: 0 8px 8px 0;
+    border: 1px solid rgba(255, 255, 255, .55);
+    border-radius: 50px;
+    padding: 2px 18px;
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: .12em;
+}
+
+.recept-kep-keret{
+    border-radius: 16px;
+    overflow: hidden;
+    height: 420px;
+    margin-bottom: 26px;
+}
+
+.recept-kep{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.recept-kartya h3{
+    font-size: 26px;
+    font-weight: 700;
+    margin: 24px 0 12px;
+    color: #fff;
+}
+
+.kommentek li{
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, .15);
+}
+
+.kommentek i{
+    color: #f2b43c;
+}
+
+.ures{
+    color: #e6dccd;
+    padding: 10px 0;
+}
+
+.site-footer{
+    background-color: #1a1410;
+    color: #e6dccd;
+    padding: 60px 0 24px;
+    border-top: 2px solid #f2b43c;
+    position: relative;
+    z-index: 1;
+}
+
+.site-footer h3{
+    color: #f2b43c;
+    font-size: 24px;
+}
+
+.site-footer a{
+    display: block;
+    color: #fff;
+    text-decoration: none;
+}
+
+.site-footer p a{
+    display: inline;
+    color: #f2b43c;
+}
+
+.site-footer a:hover{
+    color: #f2b43c;
+}
+
+.footer-logo{
+    width: 140px;
+    background: #fff;
+    border-radius: 12px;
+    padding: 6px 10px;
+    margin-bottom: 10px;
+}
+
+.copy{
+    margin: 40px 0 0;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, .15);
+    font-size: 19px;
+}

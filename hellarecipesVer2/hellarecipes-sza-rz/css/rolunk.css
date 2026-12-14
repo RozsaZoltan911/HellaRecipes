@@ -1,0 +1,86 @@
+.bemutatkozas{
+    padding: 60px 0 130px;
+}
+
+.bemutatkozas-doboz{
+    display: flex;
+    background-color: #fffaf2;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.bemutatkozas-doboz img{
+    width: 50%;
+    height: 360px;
+    object-fit: cover;
+}
+
+.bemutatkozas-szoveg{
+    flex: 1;
+    align-self: center;
+    padding: 40px;
+}
+
+.bemutatkozas-szoveg h1{
+    font-size: 3rem;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.bemutatkozas-szoveg p{
+    margin: 0;
+}
+
+.szakertok{
+    background-color: #e3d8c3;
+    padding-bottom: 70px;
+}
+
+.szakertok-cim{
+    display: inline-block;
+    position: relative;
+    top: -50px;
+    margin: 0;
+    padding: 26px 80px;
+    background-color: #fffaf2;
+    border-radius: 16px;
+    font-size: 2.4rem;
+    font-weight: 600;
+}
+
+.rolunk-kep{
+    display: block;
+    width: 100%;
+    max-width: 900px;
+    height: 440px;
+    margin: 0 auto 24px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+.rolunk-szoveg{
+    max-width: 620px;
+    margin: 0 auto 28px;
+}
+
+.napi-felirat{
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.napi-recept-gomb{
+    display: block;
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: #fffaf2;
+    color: #1a1410;
+}
+
+.napi-recept-gomb:hover{
+    background-color: #f2b43c;
+    color: #1a1410;
+}
+
+.osszes-recept{
+    padding: 70px 0;
+}
