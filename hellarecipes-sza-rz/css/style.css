@@ -79,6 +79,7 @@ nav img.logo{
 }
 
 .profile-icon{
+    border: none;
     border-radius: 50px;
     height: 50px;
     width: 50px;
@@ -92,8 +93,50 @@ nav img.logo{
     background-color: #c8471d;
 }
 
-.bg-section{
-    position: relative;
+.profil-panel{
+    inset: 100px 24px auto auto;
+    width: 340px;
+    max-width: calc(100% - 24px);
+    padding: 20px;
+    background-color: #fffaf2;
+    color: #1a1410;
+    border: 2px solid #1a1410;
+    border-radius: 16px;
+}
+
+.profil-panel h2{
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 14px;
+}
+
+.profil-panel p{
+    margin: 0;
+}
+
+.nemreg-lista a{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 6px;
+    border-radius: 12px;
+    color: #1a1410;
+    text-decoration: none;
+    line-height: 1.2;
+}
+
+.nemreg-lista a:hover{
+    background-color: #f2b43c;
+}
+
+.nemreg-lista img{
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;
+    border-radius: 10px;
+}
+
+.bg-section{    position: relative;
     overflow: hidden;
     color: #fff;
     background-color: #1a1410;

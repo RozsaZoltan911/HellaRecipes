@@ -1,4 +1,16 @@
 @media (max-width: 991px){
+    .velemeny-oldal{
+        padding: 40px 0;
+    }
+
+    .velemeny-fejlec{
+        margin-bottom: 40px;
+    }
+
+    .velemeny-elrendezes{
+        gap: 30px;
+    }
+
     .kereso-hely{
         order: 3;
         flex: 1 1 100%;
@@ -77,6 +89,22 @@
 }
 
 @media (max-width: 767px){
+    .profil-panel{
+        inset: 72px 12px auto auto;
+    }
+
+    .velemeny-fejlec h1{
+        font-size: 2.4rem;
+    }
+
+    .velemeny-elrendezes{
+        grid-template-columns: 1fr;
+    }
+
+    .velemeny-kartya{
+        padding: 24px;
+    }
+
     .recept-elrendezes{
         display: flex;
         flex-direction: column;

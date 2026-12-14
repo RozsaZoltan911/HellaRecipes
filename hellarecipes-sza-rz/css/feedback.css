@@ -1,0 +1,71 @@
+.velemeny-oldal{
+    padding: 60px 0 80px;
+}
+
+.velemeny-fejlec{
+    margin-bottom: 60px;
+}
+
+.velemeny-felirat{
+    margin-bottom: 10px;
+    font-weight: 700;
+    color: rgb(151, 60, 0);
+}
+
+.velemeny-fejlec h1{
+    font-size: 3.6rem;
+    font-weight: 700;
+}
+
+.velemeny-elrendezes{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.velemeny-elrendezes h2{
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.velemeny-pontok{
+    margin: 28px 0 0;
+}
+
+.velemeny-pontok li{
+    margin-bottom: 14px;
+    padding: 14px 20px;
+    background-color: #fffaf2;
+    border-radius: 12px;
+}
+
+.velemeny-pontok i{
+    margin-right: 12px;
+    color: #c8471d;
+}
+
+.velemeny-kartya{
+    display: flex;
+    flex-direction: column;
+    padding: 36px;
+    background-color: #1a1410;
+    border-radius: 24px;
+    color: #f5ede0;
+}
+
+.velemeny-kartya label{
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.velemeny-kartya input, .velemeny-kartya textarea{
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 10px 18px;
+    background-color: #fffaf2;
+    border: none;
+    border-radius: 12px;
+    resize: none;
+}

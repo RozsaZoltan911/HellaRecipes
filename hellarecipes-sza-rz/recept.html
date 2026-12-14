@@ -22,8 +22,12 @@
                     <a href="feedback.html" class="nav-btn">Visszajelzés</a>
                 </li>
                 <li>
-                    <div class="profile-icon d-flex align-items-center justify-content-center">
+                    <button type="button" class="profile-icon d-flex align-items-center justify-content-center" popovertarget="profil" aria-label="Nemrég megtekintett receptek">
                         <i class="bi bi-person"></i>
+                    </button>
+                    <div id="profil" class="profil-panel" popover>
+                        <h2>Nemrég megtekintett</h2>
+                        <div class="nemreg-lista"></div>
                     </div>
                 </li>
             </ul>
@@ -89,6 +93,7 @@
     </footer>
     <script src="js/Recept.js"></script>
     <script src="js/apiKezeles.js"></script>
+    <script src="js/profil.js"></script>
     <script src="js/recept-oldal.js"></script>
 </body>
 </html>

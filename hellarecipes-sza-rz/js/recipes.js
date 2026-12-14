@@ -3,9 +3,10 @@ var categorySelect = document.querySelector(".szuro-kategoria")
 var areaSelect = document.querySelector(".szuro-konyha")
 var ingredientSelect = document.querySelector(".szuro-hozzavalo")
 var sortSelect = document.querySelector(".szuro-rendezes")
+var recentCheckbox = document.querySelector(".szuro-nemreg input")
 var moreButton = document.querySelector(".tobb-gomb")
 
-var ingredientIDs = []
+var selectedIngredients = []
 var visibleCount = 12
 
 function addOption(select, word){
@@ -42,8 +43,12 @@ function filterRecipes(){
     if (areaSelect.value != "") {
         result = result.filter(meal => meal.getKonyha() == areaSelect.value)
     }
-    if (ingredientSelect.value != "") {
-        result = result.filter(meal => ingredientIDs.includes(meal.getID()))
+    for (let ingredient of selectedIngredients) {
+        result = result.filter(meal => ingredient.ids.includes(meal.getID()))
+    }
+    if (recentCheckbox.checked) {
+        var viewedIDs = getViewed().map(item => item.id)
+        result = result.filter(meal => viewedIDs.includes(meal.getID()))
     }
     if (sortSelect.value != "") {
         result.sort((a, b) => a.getNev().localeCompare(b.getNev()))
@@ -104,24 +109,50 @@ function search(event){
     restartList()
 }
 
-async function changeIngredient(){
+function showIngredients(){
+    var box = document.querySelector(".valasztott-hozzavalok")
+    box.innerHTML = ""
+    for (let ingredient of selectedIngredients) {
+        var button = document.createElement("button")
+        button.textContent = ingredient.option.textContent + " ×"
+        button.addEventListener("click", () => removeIngredient(ingredient))
+        box.append(button)
+    }
+}
+
+async function addIngredient(){
+    var option = ingredientSelect.selectedOptions[0]
     ingredientSelect.disabled = true
     try{
-        if (ingredientSelect.value != "") {
-            ingredientIDs = await loadIDsByIngredient(ingredientSelect.value)
-        }
+        var ids = await loadIDsByIngredient(option.value)
+        selectedIngredients.push({ option: option, ids: ids })
+        option.disabled = true
     }catch(error){
         console.log(error)
-        ingredientSelect.value = ""
     }
     ingredientSelect.disabled = false
+    ingredientSelect.value = ""
+    showIngredients()
+    restartList()
+}
+
+function removeIngredient(ingredient){
+    selectedIngredients = selectedIngredients.filter(item => item != ingredient)
+    ingredient.option.disabled = false
+    showIngredients()
     restartList()
 }
 
 function clearFilters(){
-    for (let field of [searchInput, categorySelect, areaSelect, ingredientSelect, sortSelect]) {
+    for (let field of [searchInput, categorySelect, areaSelect, sortSelect]) {
         field.value = ""
     }
+    for (let ingredient of selectedIngredients) {
+        ingredient.option.disabled = false
+    }
+    selectedIngredients = []
+    recentCheckbox.checked = false
+    showIngredients()
     restartList()
 }
 
@@ -146,7 +177,8 @@ searchInput.addEventListener("input", restartList)
 categorySelect.addEventListener("change", restartList)
 areaSelect.addEventListener("change", restartList)
 sortSelect.addEventListener("change", restartList)
-ingredientSelect.addEventListener("change", changeIngredient)
+recentCheckbox.addEventListener("change", restartList)
+ingredientSelect.addEventListener("change", addIngredient)
 moreButton.addEventListener("click", showMore)
 
 init()

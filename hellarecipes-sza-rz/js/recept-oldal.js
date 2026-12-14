@@ -80,6 +80,8 @@ async function init(){
         showSteps()
         loadComments()
         showComments()
+        saveViewed(meal)
+        showViewed()
         document.querySelector(".recept-allapot").classList.add("d-none")
         document.querySelector(".recept-tartalom").classList.remove("d-none")
     }catch(error){

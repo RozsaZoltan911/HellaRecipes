@@ -24,8 +24,12 @@
                     </form>
                 </li>
                 <li>
-                    <div class="profile-icon d-flex align-items-center justify-content-center">
+                    <button type="button" class="profile-icon d-flex align-items-center justify-content-center" popovertarget="profil" aria-label="Nemrég megtekintett receptek">
                         <i class="bi bi-person"></i>
+                    </button>
+                    <div id="profil" class="profil-panel" popover>
+                        <h2>Nemrég megtekintett</h2>
+                        <div class="nemreg-lista"></div>
                     </div>
                 </li>
             </ul>
@@ -40,8 +44,14 @@
             <select class="form-select szuro-konyha" aria-label="Konyha">
                 <option value="">Konyha</option>
             </select>
-            <select class="form-select szuro-hozzavalo" aria-label="Hozzávaló">
-                <option value="">Hozzávaló</option>
+            <select class="form-select szuro-rendezes" aria-label="Rendezés">
+                <option value="">Rendezés</option>
+                <option value="az">Név: A-Z</option>
+                <option value="za">Név: Z-A</option>
+            </select>
+            <h2>Mi van otthon?</h2>
+            <select class="form-select szuro-hozzavalo" aria-label="Hozzávaló hozzáadása">
+                <option value="">Hozzávaló hozzáadása</option>
                 <option value="Chicken Breast">Csirkemell</option>
                 <option value="Beef">Marhahús</option>
                 <option value="Salmon">Lazac</option>
@@ -57,11 +67,10 @@
                 <option value="Mushrooms">Gomba</option>
                 <option value="Lemon">Citrom</option>
             </select>
-            <select class="form-select szuro-rendezes" aria-label="Rendezés">
-                <option value="">Rendezés</option>
-                <option value="az">Név: A-Z</option>
-                <option value="za">Név: Z-A</option>
-            </select>
+            <div class="valasztott-hozzavalok"></div>
+            <label class="szuro-nemreg">
+                <input type="checkbox"> Csak a nemrég megtekintettek
+            </label>
             <button type="button" class="szuro-torles">Szűrők törlése</button>
         </aside>
         <section class="lista-tartalom">
@@ -96,6 +105,7 @@
     </footer>
     <script src="js/Recept.js"></script>
     <script src="js/apiKezeles.js"></script>
+    <script src="js/profil.js"></script>
     <script src="js/recipes.js"></script>
 </body>
 </html>

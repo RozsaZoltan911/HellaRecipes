@@ -117,6 +117,49 @@
     }
 }
 
+.szurok h2{
+    margin: 12px 0;
+    font-size: 1.4rem;
+    font-weight: 600;
+}
+
+.szurok option:disabled{
+    opacity: .4;
+}
+
+.valasztott-hozzavalok{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.valasztott-hozzavalok button{
+    padding: 4px 14px;
+    border: none;
+    border-radius: 50px;
+    background-color: #f2b43c;
+    color: #1a1410;
+    font-size: 19px;
+    font-weight: 600;
+}
+
+.valasztott-hozzavalok button:hover{
+    background-color: #1a1410;
+    color: #f5ede0;
+}
+
+.szuro-nemreg{
+    display: block;
+    margin: 14px 0 18px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.szuro-nemreg input{
+    margin-right: 6px;
+    accent-color: #c8471d;
+}
+
 .szuro-torles{
     width: 100%;
     padding: 10px 16px;

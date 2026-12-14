@@ -1,0 +1,1 @@
+document.querySelector(".ev").textContent = new Date().getFullYear()
