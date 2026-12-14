@@ -7,73 +7,72 @@
     <title>Recept - FOOD receptkönyv</title>
     <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/recept.css">
     <link rel="stylesheet" href="css/media.css">
 </head>
-<body>
-    <header class="w-100 site-header">
+<body id="recipePage">
+    <header class="w-100 siteHeader">
         <nav>
             <ul class="list-unstyled d-flex flex-wrap align-items-center justify-content-between m-0">
                 <li>
                     <a href="index.html"><img src="img/logo.svg" alt="FOOD logó" class="logo"></a>
                 </li>
-                <li class="nav-links">
-                    <a href="index.html" class="nav-btn">Főoldal</a>
-                    <a href="feedback.html" class="nav-btn">Visszajelzés</a>
+                <li class="navLinks">
+                    <a href="index.html" class="navBtn">Főoldal</a>
+                    <a href="feedback.html" class="navBtn">Visszajelzés</a>
                 </li>
                 <li>
-                    <button type="button" class="profile-icon d-flex align-items-center justify-content-center" popovertarget="profil" aria-label="Nemrég megtekintett receptek">
+                    <button type="button" class="profileIcon d-flex align-items-center justify-content-center" popovertarget="profil" aria-label="Nemrég megtekintett receptek">
                         <i class="bi bi-person"></i>
                     </button>
-                    <div id="profil" class="profil-panel" popover>
+                    <div id="profil" class="profilPanel" popover>
                         <h2>Nemrég megtekintett</h2>
-                        <div class="nemreg-lista"></div>
+                        <div class="nemregLista"></div>
                     </div>
                 </li>
             </ul>
         </nav>
     </header>
-    <main class="recept-oldal">
+    <main class="receptOldal">
         <div class="container">
             <a href="recipes.html" class="vissza"><i class="bi bi-arrow-left"></i> Vissza a receptekhez</a>
-            <p class="recept-allapot">Betöltés...</p>
-            <div class="recept-tartalom d-none">
-                <div class="recept-elrendezes">
-                    <aside class="recept-doboz">
+            <p class="receptAllapot">Betöltés...</p>
+            <div class="receptTartalom d-none">
+                <div class="receptElrendezes">
+                    <aside class="receptDoboz">
                         <h2>Hozzávalók</h2>
                         <ul class="hozzavalok list-unstyled"></ul>
                     </aside>
-                    <div class="recept-jobb">
-                        <div class="recept-doboz recept-cim">
+                    <div class="receptJobb">
+                        <div class="receptDoboz receptCim">
                             <h1></h1>
-                            <p class="recept-info"></p>
+                            <p class="receptInfo"></p>
                         </div>
-                        <div class="recept-kep-keret">
-                            <img src="img/napi-hatter.jpg" alt="" class="recept-kep">
+                        <div class="receptKepKeret">
+                            <img src="img/napi-hatter.jpg" alt="" class="receptKep">
                         </div>
-                        <div class="recept-doboz">
+                        <div class="receptDoboz">
                             <h2>Elkészítés</h2>
                             <div class="elkeszites"></div>
                         </div>
                     </div>
                 </div>
-                <section class="recept-kartya hozzaszolasok">
+                <section class="receptKartya hozzaszolasok">
                     <h2>Hozzászólások</h2>
-                    <form class="hozzaszolas-urlap">
-                        <input type="text" class="hozzaszolas-szoveg" placeholder="Írd le a véleményed..." aria-label="Hozzászólás" maxlength="300" required>
-                        <input type="text" class="hozzaszolas-nev" placeholder="Neved" aria-label="Neved" maxlength="30" required>
-                        <button type="submit" class="hozzaszolas-gomb" aria-label="Küldés"><i class="bi bi-send"></i></button>
+                    <form class="hozzaszolasUrlap">
+                        <input type="text" class="hozzaszolasSzoveg" placeholder="Írd le a véleményed..." aria-label="Hozzászólás" maxlength="300" required>
+                        <input type="text" class="hozzaszolasNev" placeholder="Neved" aria-label="Neved" maxlength="30" required>
+                        <button type="submit" class="hozzaszolasGomb" aria-label="Küldés"><i class="bi bi-send"></i></button>
                     </form>
                     <ul class="kommentek list-unstyled m-0"></ul>
                 </section>
             </div>
         </div>
     </main>
-    <footer class="site-footer">
+    <footer class="siteFooter">
         <div class="container">
             <div class="row g-4">
                 <div class="col-md-4">
-                    <img src="img/logo.svg" alt="FOOD logó" class="footer-logo">
+                    <img src="img/logo.svg" alt="FOOD logó" class="footerLogo">
                     <p>Receptek, hozzávalók és ötletek minden napra.</p>
                 </div>
                 <div class="col-md-4">
@@ -92,8 +91,6 @@
         </div>
     </footer>
     <script src="js/Recept.js"></script>
-    <script src="js/apiKezeles.js"></script>
-    <script src="js/profil.js"></script>
-    <script src="js/recept-oldal.js"></script>
+    <script src="js/script.js"></script>
 </body>
 </html>

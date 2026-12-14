@@ -1,17 +1,17 @@
 @media (max-width: 991px){
-    .velemeny-oldal{
+    .velemenyOldal{
         padding: 40px 0;
     }
 
-    .velemeny-fejlec{
+    .velemenyFejlec{
         margin-bottom: 40px;
     }
 
-    .velemeny-elrendezes{
+    .velemenyElrendezes{
         gap: 30px;
     }
 
-    .kereso-hely{
+    .keresoHely{
         order: 3;
         flex: 1 1 100%;
     }
@@ -20,7 +20,7 @@
         max-width: none;
     }
 
-    .lista-oldal{
+    .listaOldal{
         gap: 20px;
         padding: 20px;
     }
@@ -32,20 +32,20 @@
         align-self: flex-start;
     }
 
-    .lista-tartalom{
+    .listaTartalom{
         padding: 0;
     }
 
-    .lista-racs{
+    .listaRacs{
         grid-template-columns: repeat(2, 1fr);
     }
 
-    .nav-links{
+    .navLinks{
         order: 3;
         width: 100%;
     }
 
-    .nav-links .nav-btn{
+    .navLinks .navBtn{
         flex: 1;
     }
 
@@ -53,7 +53,7 @@
         padding: 100px 0;
     }
 
-    .hero .hero-title{
+    .hero .heroTitle{
         font-size: 4rem;
     }
 
@@ -61,7 +61,7 @@
         padding: 60px 0;
     }
 
-    .kategoria-racs{
+    .kategoriaRacs{
         grid-template-columns: repeat(2, 1fr);
     }
 
@@ -73,72 +73,72 @@
         padding: 40px 0;
     }
 
-    .szakertok-cim{
+    .szakertokCim{
         top: 0;
         margin-bottom: 24px;
         padding: 14px 50px;
     }
 
-    .rolunk-kep{
+    .rolunkKep{
         height: 360px;
     }
 
-    .osszes-recept{
+    .osszesRecept{
         padding: 40px 0;
     }
 }
 
 @media (max-width: 767px){
-    .profil-panel{
+    .profilPanel{
         inset: 72px 12px auto auto;
     }
 
-    .velemeny-fejlec h1{
+    .velemenyFejlec h1{
         font-size: 2.4rem;
     }
 
-    .velemeny-elrendezes{
+    .velemenyElrendezes{
         grid-template-columns: 1fr;
     }
 
-    .velemeny-kartya{
+    .velemenyKartya{
         padding: 24px;
     }
 
-    .recept-elrendezes{
+    .receptElrendezes{
         display: flex;
         flex-direction: column;
         align-items: stretch;
         gap: 16px;
     }
 
-    .recept-jobb{
+    .receptJobb{
         display: contents;
     }
 
-    .recept-cim{
+    .receptCim{
         order: -2;
     }
 
-    .recept-elrendezes .recept-kep-keret{
+    .receptElrendezes .receptKepKeret{
         order: -1;
         height: 260px;
         margin: 0;
     }
 
-    .recept-cim h1{
+    .receptCim h1{
         font-size: 2rem;
     }
 
-    .hozzaszolas-urlap{
+    .hozzaszolasUrlap{
         flex-wrap: wrap;
     }
 
-    .hozzaszolas-szoveg{
+    .hozzaszolasSzoveg{
         flex: 1 1 100%;
     }
 
-    .lista-oldal{
+    .listaOldal{
         flex-direction: column;
         padding: 12px;
     }
@@ -147,11 +147,11 @@
         width: 100%;
     }
 
-    .lista-tartalom{
+    .listaTartalom{
         width: 100%;
     }
 
-    .lista-racs{
+    .listaRacs{
         grid-template-columns: 1fr;
     }
 
@@ -164,7 +164,7 @@
         height: 56px;
     }
 
-    .nav-btn{
+    .navBtn{
         padding: 4px 10px;
         font-size: 16px;
         letter-spacing: .05em;
@@ -174,7 +174,7 @@
         padding: 70px 0;
     }
 
-    .hero .hero-title{
+    .hero .heroTitle{
         font-size: 2.8rem;
     }
 
@@ -183,51 +183,51 @@
         letter-spacing: .2em;
     }
 
-    .szekcio-cim{
+    .szekcioCim{
         font-size: 2.2rem;
     }
 
-    .napi-kep{
+    .napiKep{
         height: 260px;
     }
 
-    .kategoria-tartalom{
+    .kategoriaTartalom{
         flex-direction: column;
         align-items: stretch;
         gap: 24px;
     }
 
-    .kategoria-tartalom .gomb{
+    .kategoriaTartalom .gomb{
         text-align: center;
     }
 
-    .kategoria-kartya img{
+    .kategoriaKartya img{
         height: 80px;
     }
 
-    .bemutatkozas-doboz{
+    .bemutatkozasDoboz{
         flex-direction: column;
     }
 
-    .bemutatkozas-doboz img{
+    .bemutatkozasDoboz img{
         width: 100%;
         height: 200px;
     }
 
-    .bemutatkozas-szoveg{
+    .bemutatkozasSzoveg{
         padding: 24px;
         text-align: center;
     }
 
-    .bemutatkozas-szoveg h1{
+    .bemutatkozasSzoveg h1{
         font-size: 2.4rem;
     }
 
-    .szakertok-cim{
+    .szakertokCim{
         font-size: 2rem;
     }
 
-    .rolunk-kep{
+    .rolunkKep{
         height: 250px;
     }
 }

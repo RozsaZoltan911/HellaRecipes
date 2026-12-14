@@ -7,50 +7,49 @@
     <title>Receptek - FOOD receptkönyv</title>
     <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/recipes.css">
     <link rel="stylesheet" href="css/media.css">
 </head>
-<body>
-    <header class="w-100 site-header">
+<body id="recipesPage">
+    <header class="w-100 siteHeader">
         <nav>
             <ul class="list-unstyled d-flex flex-wrap align-items-center justify-content-between m-0">
                 <li>
                     <a href="index.html"><img src="img/logo.svg" alt="FOOD logó" class="logo"></a>
                 </li>
-                <li class="kereso-hely">
+                <li class="keresoHely">
                     <form class="kereso">
-                        <input type="search" class="kereso-mezo" placeholder="Keress a receptek között..." aria-label="Keresés">
-                        <button type="submit" class="kereso-gomb" aria-label="Keresés"><i class="bi bi-search"></i></button>
+                        <input type="search" class="keresoMezo" placeholder="Keress a receptek között..." aria-label="Keresés">
+                        <button type="submit" class="keresoGomb" aria-label="Keresés"><i class="bi bi-search"></i></button>
                     </form>
                 </li>
                 <li>
-                    <button type="button" class="profile-icon d-flex align-items-center justify-content-center" popovertarget="profil" aria-label="Nemrég megtekintett receptek">
+                    <button type="button" class="profileIcon d-flex align-items-center justify-content-center" popovertarget="profil" aria-label="Nemrég megtekintett receptek">
                         <i class="bi bi-person"></i>
                     </button>
-                    <div id="profil" class="profil-panel" popover>
+                    <div id="profil" class="profilPanel" popover>
                         <h2>Nemrég megtekintett</h2>
-                        <div class="nemreg-lista"></div>
+                        <div class="nemregLista"></div>
                     </div>
                 </li>
             </ul>
         </nav>
     </header>
-    <main class="lista-oldal">
+    <main class="listaOldal">
         <aside class="szurok">
             <h1>Receptek</h1>
-            <select class="form-select szuro-kategoria" aria-label="Kategória">
+            <select class="form-select szuroKategoria" aria-label="Kategória">
                 <option value="">Kategória</option>
             </select>
-            <select class="form-select szuro-konyha" aria-label="Konyha">
+            <select class="form-select szuroKonyha" aria-label="Konyha">
                 <option value="">Konyha</option>
             </select>
-            <select class="form-select szuro-rendezes" aria-label="Rendezés">
+            <select class="form-select szuroRendezes" aria-label="Rendezés">
                 <option value="">Rendezés</option>
                 <option value="az">Név: A-Z</option>
                 <option value="za">Név: Z-A</option>
             </select>
             <h2>Mi van otthon?</h2>
-            <select class="form-select szuro-hozzavalo" aria-label="Hozzávaló hozzáadása">
+            <select class="form-select szuroHozzavalo" aria-label="Hozzávaló hozzáadása">
                 <option value="">Hozzávaló hozzáadása</option>
                 <option value="Chicken Breast">Csirkemell</option>
                 <option value="Beef">Marhahús</option>
@@ -67,25 +66,25 @@
                 <option value="Mushrooms">Gomba</option>
                 <option value="Lemon">Citrom</option>
             </select>
-            <div class="valasztott-hozzavalok"></div>
-            <label class="szuro-nemreg">
+            <div class="valasztottHozzavalok"></div>
+            <label class="szuroNemreg">
                 <input type="checkbox"> Csak a nemrég megtekintettek
             </label>
-            <button type="button" class="szuro-torles">Szűrők törlése</button>
+            <button type="button" class="szuroTorles">Szűrők törlése</button>
         </aside>
-        <section class="lista-tartalom">
+        <section class="listaTartalom">
             <p class="talalatok">Betöltés...</p>
-            <div class="lista-racs"></div>
+            <div class="listaRacs"></div>
             <div class="text-center">
-                <button type="button" class="gomb gomb-sarga tobb-gomb d-none">Több recept</button>
+                <button type="button" class="gomb gombSarga tobbGomb d-none">Több recept</button>
             </div>
         </section>
     </main>
-    <footer class="site-footer">
+    <footer class="siteFooter">
         <div class="container">
             <div class="row g-4">
                 <div class="col-md-4">
-                    <img src="img/logo.svg" alt="FOOD logó" class="footer-logo">
+                    <img src="img/logo.svg" alt="FOOD logó" class="footerLogo">
                     <p>Receptek, hozzávalók és ötletek minden napra.</p>
                 </div>
                 <div class="col-md-4">
@@ -104,8 +103,6 @@
         </div>
     </footer>
     <script src="js/Recept.js"></script>
-    <script src="js/apiKezeles.js"></script>
-    <script src="js/profil.js"></script>
-    <script src="js/recipes.js"></script>
+    <script src="js/script.js"></script>
 </body>
 </html>

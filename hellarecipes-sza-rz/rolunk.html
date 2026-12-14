@@ -7,27 +7,26 @@
     <title>Rólunk - FOOD receptkönyv</title>
     <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/rolunk.css">
     <link rel="stylesheet" href="css/media.css">
 </head>
-<body>
-    <header class="w-100 site-header">
+<body id="aboutPage">
+    <header class="w-100 siteHeader">
         <nav>
             <ul class="list-unstyled d-flex flex-wrap align-items-center justify-content-between m-0">
                 <li>
                     <a href="index.html"><img src="img/logo.svg" alt="FOOD logó" class="logo"></a>
                 </li>
-                <li class="nav-links">
-                    <a href="index.html" class="nav-btn">Főoldal</a>
-                    <a href="feedback.html" class="nav-btn">Visszajelzés</a>
+                <li class="navLinks">
+                    <a href="index.html" class="navBtn">Főoldal</a>
+                    <a href="feedback.html" class="navBtn">Visszajelzés</a>
                 </li>
                 <li>
-                    <button type="button" class="profile-icon d-flex align-items-center justify-content-center" popovertarget="profil" aria-label="Nemrég megtekintett receptek">
+                    <button type="button" class="profileIcon d-flex align-items-center justify-content-center" popovertarget="profil" aria-label="Nemrég megtekintett receptek">
                         <i class="bi bi-person"></i>
                     </button>
-                    <div id="profil" class="profil-panel" popover>
+                    <div id="profil" class="profilPanel" popover>
                         <h2>Nemrég megtekintett</h2>
-                        <div class="nemreg-lista"></div>
+                        <div class="nemregLista"></div>
                     </div>
                 </li>
             </ul>
@@ -36,9 +35,9 @@
     <main>
         <section class="bemutatkozas">
             <div class="container">
-                <div class="bemutatkozas-doboz">
+                <div class="bemutatkozasDoboz">
                     <img src="img/rolunk-kenyer.jpg" alt="Frissen sült kenyér csíkos konyharuhán">
-                    <div class="bemutatkozas-szoveg">
+                    <div class="bemutatkozasSzoveg">
                         <h1>Rólunk</h1>
                         <p>Hiszünk abban, hogy a főzés nem verseny, hanem a nap egyik legnyugodtabb része. Azért készült ez a receptkönyv, hogy könnyen találj valami finomat.</p>
                     </div>
@@ -47,26 +46,26 @@
         </section>
         <section class="szakertok">
             <div class="container text-center">
-                <h2 class="szakertok-cim">Szakértőink</h2>
-                <img src="img/rolunk-szakertok.jpg" alt="Három szakács közösen dolgozik a konyhapultnál" class="rolunk-kep">
-                <p class="rolunk-szoveg">Olyan emberek, akik szeretnek főzni, és szívesen megosztják, amit tudnak.</p>
-                <p class="napi-felirat">Mit főzzünk ma?</p>
-                <a href="recipes.html" class="gomb napi-recept-gomb">Napi recept</a>
+                <h2 class="szakertokCim">Szakértőink</h2>
+                <img src="img/rolunk-szakertok.jpg" alt="Három szakács közösen dolgozik a konyhapultnál" class="rolunkKep">
+                <p class="rolunkSzoveg">Olyan emberek, akik szeretnek főzni, és szívesen megosztják, amit tudnak.</p>
+                <p class="napiFelirat">Mit főzzünk ma?</p>
+                <a href="recipes.html" class="gomb napiReceptGomb">Napi recept</a>
             </div>
         </section>
-        <section class="osszes-recept">
+        <section class="osszesRecept">
             <div class="container text-center">
-                <img src="img/rolunk-asztal.jpg" alt="Megterített asztal kenyérrel és zöldséges szendvicsekkel" class="rolunk-kep">
-                <p class="rolunk-szoveg">Nézz körül nyugodtan, és válaszd azt, amihez ma kedved van.</p>
-                <a href="recipes.html" class="gomb gomb-sarga">Összes recept</a>
+                <img src="img/rolunk-asztal.jpg" alt="Megterített asztal kenyérrel és zöldséges szendvicsekkel" class="rolunkKep">
+                <p class="rolunkSzoveg">Nézz körül nyugodtan, és válaszd azt, amihez ma kedved van.</p>
+                <a href="recipes.html" class="gomb gombSarga">Összes recept</a>
             </div>
         </section>
     </main>
-    <footer class="site-footer">
+    <footer class="siteFooter">
         <div class="container">
             <div class="row g-4">
                 <div class="col-md-4">
-                    <img src="img/logo.svg" alt="FOOD logó" class="footer-logo">
+                    <img src="img/logo.svg" alt="FOOD logó" class="footerLogo">
                     <p>Receptek, hozzávalók és ötletek minden napra.</p>
                 </div>
                 <div class="col-md-4">
@@ -85,8 +84,6 @@
         </div>
     </footer>
     <script src="js/Recept.js"></script>
-    <script src="js/apiKezeles.js"></script>
-    <script src="js/profil.js"></script>
-    <script src="js/rolunk.js"></script>
+    <script src="js/script.js"></script>
 </body>
 </html>
