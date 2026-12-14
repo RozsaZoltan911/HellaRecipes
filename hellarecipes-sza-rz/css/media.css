@@ -1,4 +1,33 @@
 @media (max-width: 991px){
+    .kereso-hely{
+        order: 3;
+        flex: 1 1 100%;
+    }
+
+    .kereso{
+        max-width: none;
+    }
+
+    .lista-oldal{
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .szurok{
+        width: 220px;
+        padding: 16px;
+        border-radius: 16px;
+        align-self: flex-start;
+    }
+
+    .lista-tartalom{
+        padding: 0;
+    }
+
+    .lista-racs{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
     .nav-links{
         order: 3;
         width: 100%;
@@ -48,6 +77,56 @@
 }
 
 @media (max-width: 767px){
+    .recept-elrendezes{
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 16px;
+    }
+
+    .recept-jobb{
+        display: contents;
+    }
+
+    .recept-cim{
+        order: -2;
+    }
+
+    .recept-elrendezes .recept-kep-keret{
+        order: -1;
+        height: 260px;
+        margin: 0;
+    }
+
+    .recept-cim h1{
+        font-size: 2rem;
+    }
+
+    .hozzaszolas-urlap{
+        flex-wrap: wrap;
+    }
+
+    .hozzaszolas-szoveg{
+        flex: 1 1 100%;
+    }
+
+    .lista-oldal{
+        flex-direction: column;
+        padding: 12px;
+    }
+
+    .szurok{
+        width: 100%;
+    }
+
+    .lista-tartalom{
+        width: 100%;
+    }
+
+    .lista-racs{
+        grid-template-columns: 1fr;
+    }
+
     header{
         padding: 6px 8px;
     }

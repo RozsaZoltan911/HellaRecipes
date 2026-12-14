@@ -1,0 +1,188 @@
+.kereso-hely{
+    flex: 1;
+}
+
+.kereso-hely + li{
+    display: flex;
+    justify-content: flex-end;
+    width: 150px;
+}
+
+.kereso{
+    display: flex;
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: #fffaf2;
+    border: 2px solid #1a1410;
+    border-radius: 50px;
+    overflow: hidden;
+}
+
+.kereso:focus-within{
+    border-color: #c8471d;
+}
+
+.kereso-mezo{
+    flex: 1;
+    min-width: 0;
+    padding: 8px 24px;
+    border: none;
+    outline: none;
+    background: none;
+}
+
+.kereso-gomb{
+    padding: 0 22px;
+    border: none;
+    background-color: #f2b43c;
+    color: #1a1410;
+}
+
+.lista-oldal{
+    display: flex;
+    min-height: 80vh;
+}
+
+.szurok{
+    width: 290px;
+    flex-shrink: 0;
+    padding: 30px 24px;
+    background-color: #e3d8c3;
+}
+
+.szurok h1{
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.szurok .form-select{
+    margin-bottom: 16px;
+    padding: 10px 40px 10px 16px;
+    background-color: #fffaf2;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    font-size: 20px;
+    color: #1a1410;
+}
+
+.szurok .form-select:hover, .szurok .form-select:focus{
+    border-color: #f2b43c;
+    box-shadow: none;
+    cursor: pointer;
+}
+
+@supports (appearance: base-select){
+    .szurok .form-select, .szurok .form-select::picker(select){
+        appearance: base-select;
+    }
+
+    .szurok .form-select::picker-icon{
+        display: none;
+    }
+
+    .szurok .form-select:open{
+        border-color: #1a1410;
+    }
+
+    .szurok .form-select::picker(select){
+        max-height: 320px;
+        margin-top: 6px;
+        padding: 6px;
+        background-color: #fffaf2;
+        border: 2px solid #1a1410;
+        border-radius: 12px;
+        box-shadow: 0 10px 24px rgba(26, 20, 16, .2);
+        overflow-y: auto;
+        scrollbar-width: none;
+    }
+
+    .szurok option{
+        padding: 8px 12px;
+        border-radius: 8px;
+    }
+
+    .szurok option:hover, .szurok option:focus{
+        background-color: #e3d8c3;
+        outline: none;
+    }
+
+    .szurok option:checked{
+        background-color: #f2b43c;
+        font-weight: 600;
+    }
+
+    .szurok option::checkmark{
+        display: none;
+    }
+}
+
+.szuro-torles{
+    width: 100%;
+    padding: 10px 16px;
+    background: none;
+    border: 2px solid #1a1410;
+    border-radius: 12px;
+    font-size: 20px;
+    font-weight: 600;
+    color: #1a1410;
+}
+
+.szuro-torles:hover{
+    background-color: #1a1410;
+    color: #f5ede0;
+}
+
+.lista-tartalom{
+    flex: 1;
+    min-width: 0;
+    padding: 30px;
+}
+
+.talalatok{
+    margin-bottom: 16px;
+    font-weight: 600;
+}
+
+.lista-racs{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-bottom: 30px;
+}
+
+.lista-kartya{
+    background-color: #fffaf2;
+    border-radius: 24px;
+    overflow: hidden;
+    color: #1a1410;
+    text-decoration: none;
+}
+
+.lista-kartya:hover{
+    background-color: #f2b43c;
+    color: #1a1410;
+}
+
+.lista-kartya img{
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 24px;
+}
+
+.lista-kartya-szoveg{
+    padding: 16px 20px 20px;
+}
+
+.lista-kartya h2{
+    font-size: 1.4rem;
+    font-weight: 600;
+    overflow-wrap: break-word;
+}
+
+.lista-kartya p{
+    margin: 0;
+    font-size: 20px;
+}

@@ -1,0 +1,125 @@
+.recept-oldal{
+    min-height: 70vh;
+    padding: 30px 0 60px;
+    background-color: #f3d9b1;
+}
+
+.vissza{
+    display: inline-block;
+    margin-bottom: 20px;
+    font-weight: 600;
+    color: #1a1410;
+    text-decoration: none;
+}
+
+.vissza:hover{
+    color: #c8471d;
+}
+
+.recept-elrendezes{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.recept-doboz{
+    padding: 24px 28px;
+    background-color: #fffaf2;
+    border-radius: 16px;
+}
+
+.recept-doboz h2, .hozzaszolasok h2{
+    font-size: 1.7rem;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.hozzavalok{
+    margin: 0;
+}
+
+.hozzavalok li{
+    padding: 8px 0;
+    border-bottom: 1px solid #e3d8c3;
+}
+
+.hozzavalok li:last-child{
+    border-bottom: none;
+}
+
+.recept-jobb{
+    min-width: 0;
+}
+
+.recept-cim{
+    text-align: center;
+}
+
+.recept-cim h1{
+    font-size: 2.8rem;
+    font-weight: 600;
+    overflow-wrap: break-word;
+}
+
+.recept-info{
+    margin: 0;
+}
+
+.recept-jobb .recept-kep-keret{
+    margin: 24px 0;
+}
+
+.elkeszites p:last-child{
+    margin-bottom: 0;
+}
+
+.hozzaszolasok{
+    margin-top: 40px;
+    border: none;
+    box-shadow: none;
+    color: #fff;
+}
+
+.hozzaszolas-urlap{
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.hozzaszolas-urlap input{
+    min-width: 0;
+    padding: 8px 18px;
+    background-color: #fffaf2;
+    border: none;
+    border-radius: 12px;
+}
+
+.hozzaszolas-szoveg{
+    flex: 3;
+}
+
+.hozzaszolas-nev{
+    flex: 1;
+}
+
+.hozzaszolas-gomb{
+    width: 54px;
+    border: none;
+    border-radius: 12px;
+    background-color: #f2b43c;
+    color: #1a1410;
+}
+
+.hozzaszolas-gomb:hover{
+    background-color: #fff;
+}
+
+.kommentek li{
+    overflow-wrap: anywhere;
+}
+
+.kommentek strong{
+    margin: 0 16px 0 10px;
+    color: #f2b43c;
+}
