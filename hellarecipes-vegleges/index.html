@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOOD receptkönyv</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+</head>
+<body id="homePage">
+    <header class="w-100 siteHeader">
+        <nav>
+            <ul class="list-unstyled d-flex flex-wrap align-items-center justify-content-between m-0">
+                <li>
+                    <a href="index.html"><img src="img/logo.svg" alt="FOOD logó" class="logo"></a>
+                </li>
+                <li class="navLinks">
+                    <a href="index.html" class="navBtn active">Főoldal</a>
+                    <a href="feedback.html" class="navBtn">Visszajelzés</a>
+                </li>
+                <li>
+                    <button type="button" class="profileIcon d-flex align-items-center justify-content-center" popovertarget="profil" aria-label="Nemrég megtekintett receptek">
+                        <i class="bi bi-person"></i>
+                    </button>
+                    <div id="profil" class="profilPanel" popover>
+                        <h2>Nemrég megtekintett</h2>
+                        <div class="nemregLista"></div>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="hiba alert alert-danger d-none m-3"></div>
+        <section class="bgSection hero">
+            <div class="bg"></div>
+            <div class="container text-center">
+                <p class="kicker">FOOD &bull; receptkönyv</p>
+                <h1 class="heroTitle">Főzz valami újat ma</h1>
+                <p class="heroSub">Receptek a világ minden tájáról, egy helyen.</p>
+            </div>
+        </section>
+        <section class="bgSection napi">
+            <div class="bg"></div>
+            <div class="container text-center">
+                <p class="kicker">A nap receptje</p>
+                <h2 class="szekcioCim napiNev">Betöltés...</h2>
+                <div class="napiMeta"></div>
+                <div class="napiKep">
+                    <img src="img/napi-hatter.jpg" alt="">
+                </div>
+                <a href="recipes.html" class="gomb gombSarga napiGomb">Recept megnyitása <i class="bi bi-arrow-right"></i></a>
+            </div>
+        </section>
+        <section class="bgSection kategoriak">
+            <div class="bg"></div>
+            <div class="container">
+                <h2 class="szekcioCim text-center">Kategóriák</h2>
+                <div class="kategoriaTartalom">
+                    <div class="kategoriaRacs"></div>
+                    <a href="recipes.html" class="gomb gombUveg">Összes recept <i class="bi bi-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="siteFooter">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <img src="img/logo.svg" alt="FOOD logó" class="footerLogo">
+                    <p>Receptek, hozzávalók és ötletek minden napra.</p>
+                </div>
+                <div class="col-md-4">
+                    <h3>Oldalak</h3>
+                    <a href="index.html">Főoldal</a>
+                    <a href="recipes.html">Receptek</a>
+                    <a href="rolunk.html">Rólunk</a>
+                    <a href="feedback.html">Visszajelzés</a>
+                </div>
+                <div class="col-md-4">
+                    <h3>Adatok</h3>
+                    <p>A recepteket és képeket a <a href="https://www.themealdb.com" target="_blank">TheMealDB</a> szolgáltatja.</p>
+                </div>
+            </div>
+            <p class="text-center copy"><span class="ev"></span> &copy; FOOD receptkönyv &bull; Minden jog fenntartva!</p>
+        </div>
+    </footer>
+    <script src="js/Recept.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

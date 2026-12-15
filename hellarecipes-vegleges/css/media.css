@@ -1,0 +1,233 @@
+@media (max-width: 991px){
+    .velemenyOldal{
+        padding: 40px 0;
+    }
+
+    .velemenyFejlec{
+        margin-bottom: 40px;
+    }
+
+    .velemenyElrendezes{
+        gap: 30px;
+    }
+
+    .keresoHely{
+        order: 3;
+        flex: 1 1 100%;
+    }
+
+    .kereso{
+        max-width: none;
+    }
+
+    .listaOldal{
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .szurok{
+        width: 220px;
+        padding: 16px;
+        border-radius: 16px;
+        align-self: flex-start;
+    }
+
+    .listaTartalom{
+        padding: 0;
+    }
+
+    .listaRacs{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .navLinks{
+        order: 3;
+        width: 100%;
+    }
+
+    .navLinks .navBtn{
+        flex: 1;
+    }
+
+    .hero{
+        padding: 100px 0;
+    }
+
+    .hero .heroTitle{
+        font-size: 4rem;
+    }
+
+    .napi, .kategoriak{
+        padding: 60px 0;
+    }
+
+    .kategoriaRacs{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .bemutatkozas{
+        padding: 40px 0;
+    }
+
+    .szakertok{
+        padding: 40px 0;
+    }
+
+    .szakertokCim{
+        top: 0;
+        margin-bottom: 24px;
+        padding: 14px 50px;
+    }
+
+    .rolunkKep{
+        height: 360px;
+    }
+
+    .osszesRecept{
+        padding: 40px 0;
+    }
+}
+
+@media (max-width: 767px){
+    .profilPanel{
+        inset: 72px 12px auto auto;
+    }
+
+    .velemenyFejlec h1{
+        font-size: 2.4rem;
+    }
+
+    .velemenyElrendezes{
+        grid-template-columns: 1fr;
+    }
+
+    .velemenyKartya{
+        padding: 24px;
+    }
+
+    .receptElrendezes{
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 16px;
+    }
+
+    .receptJobb{
+        display: contents;
+    }
+
+    .receptCim{
+        order: -2;
+    }
+
+    .receptElrendezes .receptKepKeret{
+        order: -1;
+        height: 260px;
+        margin: 0;
+    }
+
+    .receptCim h1{
+        font-size: 2rem;
+    }
+
+    .hozzaszolasUrlap{
+        flex-wrap: wrap;
+    }
+
+    .hozzaszolasSzoveg{
+        flex: 1 1 100%;
+    }
+
+    .listaOldal{
+        flex-direction: column;
+        padding: 12px;
+    }
+
+    .szurok{
+        width: 100%;
+    }
+
+    .listaTartalom{
+        width: 100%;
+    }
+
+    .listaRacs{
+        grid-template-columns: 1fr;
+    }
+
+    header{
+        padding: 6px 8px;
+    }
+
+    nav img.logo{
+        width: 110px;
+        height: 56px;
+    }
+
+    .navBtn{
+        padding: 4px 10px;
+        font-size: 16px;
+        letter-spacing: .05em;
+    }
+
+    .hero{
+        padding: 70px 0;
+    }
+
+    .hero .heroTitle{
+        font-size: 2.8rem;
+    }
+
+    .kicker{
+        font-size: 16px;
+        letter-spacing: .2em;
+    }
+
+    .szekcioCim{
+        font-size: 2.2rem;
+    }
+
+    .napiKep{
+        height: 260px;
+    }
+
+    .kategoriaTartalom{
+        flex-direction: column;
+        align-items: stretch;
+        gap: 24px;
+    }
+
+    .kategoriaTartalom .gomb{
+        text-align: center;
+    }
+
+    .kategoriaKartya img{
+        height: 80px;
+    }
+
+    .bemutatkozasDoboz{
+        flex-direction: column;
+    }
+
+    .bemutatkozasDoboz img{
+        width: 100%;
+        height: 200px;
+    }
+
+    .bemutatkozasSzoveg{
+        padding: 24px;
+        text-align: center;
+    }
+
+    .bemutatkozasSzoveg h1{
+        font-size: 2.4rem;
+    }
+
+    .szakertokCim{
+        font-size: 2rem;
+    }
+
+    .rolunkKep{
+        height: 250px;
+    }
+}

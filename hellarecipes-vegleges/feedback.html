@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visszajelzés - FOOD receptkönyv</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+</head>
+<body id="feedbackPage">
+    <header class="w-100 siteHeader">
+        <nav>
+            <ul class="list-unstyled d-flex flex-wrap align-items-center justify-content-between m-0">
+                <li>
+                    <a href="index.html"><img src="img/logo.svg" alt="FOOD logó" class="logo"></a>
+                </li>
+                <li class="navLinks">
+                    <a href="index.html" class="navBtn">Főoldal</a>
+                    <a href="feedback.html" class="navBtn active">Visszajelzés</a>
+                </li>
+                <li>
+                    <button type="button" class="profileIcon d-flex align-items-center justify-content-center" popovertarget="profil" aria-label="Nemrég megtekintett receptek">
+                        <i class="bi bi-person"></i>
+                    </button>
+                    <div id="profil" class="profilPanel" popover>
+                        <h2>Nemrég megtekintett</h2>
+                        <div class="nemregLista"></div>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main class="velemenyOldal">
+        <div class="container">
+            <div class="text-center velemenyFejlec">
+                <p class="velemenyFelirat">Visszajelzés</p>
+                <h1>Mondd el a véleményed!</h1>
+            </div>
+            <div class="velemenyElrendezes">
+                <div>
+                    <h2>Segíts, hogy jobbak legyünk</h2>
+                    <p>Néhány mondat is sokat számít. Írd meg, milyen volt nálunk böngészni és főzni.</p>
+                    <ul class="velemenyPontok list-unstyled">
+                        <li><i class="bi bi-heart"></i> Mi tetszett a legjobban?</li>
+                        <li><i class="bi bi-lightbulb"></i> Mit látnál még szívesen?</li>
+                        <li><i class="bi bi-bug"></i> Találtál valahol hibát?</li>
+                    </ul>
+                </div>
+                <form class="velemenyKartya">
+                    <label for="nev">Neved</label>
+                    <input type="text" id="nev" placeholder="Hogy szólíthatunk?">
+                    <label for="uzenet">Üzeneted</label>
+                    <textarea id="uzenet" rows="7" placeholder="Írd ide a véleményed..."></textarea>
+                    <button type="button" class="gomb gombSarga">Küldés</button>
+                </form>
+            </div>
+        </div>
+    </main>
+    <footer class="siteFooter">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <img src="img/logo.svg" alt="FOOD logó" class="footerLogo">
+                    <p>Receptek, hozzávalók és ötletek minden napra.</p>
+                </div>
+                <div class="col-md-4">
+                    <h3>Oldalak</h3>
+                    <a href="index.html">Főoldal</a>
+                    <a href="recipes.html">Receptek</a>
+                    <a href="rolunk.html">Rólunk</a>
+                    <a href="feedback.html">Visszajelzés</a>
+                </div>
+                <div class="col-md-4">
+                    <h3>Adatok</h3>
+                    <p>A recepteket és képeket a <a href="https://www.themealdb.com" target="_blank">TheMealDB</a> szolgáltatja.</p>
+                </div>
+            </div>
+            <p class="text-center copy"><span class="ev"></span> &copy; FOOD receptkönyv &bull; Minden jog fenntartva!</p>
+        </div>
+    </footer>
+    <script src="js/Recept.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
